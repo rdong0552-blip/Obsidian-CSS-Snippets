@@ -1,0 +1,5 @@
+/* 调整笔记正文的字间距 */
+.markdown-preview-view,
+.markdown-source-view {
+    letter-spacing: 0.05em;
+}
